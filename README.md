@@ -1,2 +1,3 @@
-# sample-if
-인터페이스 예제
+# Cursor AI 실습 자료
+
+
